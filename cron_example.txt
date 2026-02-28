@@ -1,0 +1,2 @@
+# Run every 5 minutes
+*/5 * * * * /full/path/to/server_health.sh >> /var/log/server_health.log 2>&1
